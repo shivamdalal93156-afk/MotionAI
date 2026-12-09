@@ -2,8 +2,6 @@
 
 AI-powered motion-template studio: scan After Effects templates, generate configs and previews, and render customised motion videos.
 
-Live demo: https://motion-ai-three.vercel.app
-
 ## What it is
 
 MotionAI lets you browse a library of motion templates, edit their text, colours and other fields, preview the result, and render a finished video. The backend scans template projects, extracts editable fields, generates AI-assisted configs and previews, and handles rendering and voice sync.
